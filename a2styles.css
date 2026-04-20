@@ -1,0 +1,46 @@
+
+h1{
+  font-family: "Boldonse", system-ui;
+  font-weight: 400;
+  font-style: thin;
+    color:antiquewhite;
+    font-size: 45px;
+    margin: 0 0 6px 0;
+    text-shadow: 4px 5px 2px #C04412;
+
+}
+h2{
+  font-family: "Montserrat", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+    color:antiquewhite;
+    font-size: 20px;
+    margin: 6; 
+
+    
+
+}
+h3{
+  font-family: "Montserrat", sans-serif;
+  font-weight: 200;
+  font-style: thin;
+    color:white;
+    font-size: 15px;
+    margin: 10 6px;
+        line-height: 1.6;
+
+
+}
+body {
+  background: radial-gradient(circle at 60% 30%, #291C15 0%, #181926 100%);
+}
+.content-box {
+  background: rgba(20,19,23, 0.55);
+  border-radius: 20px;
+  box-shadow: 0 0 12px #181926, 0 0 8px #C04412;
+  width: 1000px;
+  margin: 30px auto;
+  padding: 5px 0 20px 0;
+}
+
+
